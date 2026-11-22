@@ -5,7 +5,7 @@ import { Download } from "lucide-react";
 export function meta() {
   return [
     { title: "Privacy Policy • HeartHero" },
-    { name: "description", content: "Privacy practices for HeartHero Fitness" },
+    { name: "description", content: "Privacy practices for HeartFitt LLC" },
   ];
 }
 

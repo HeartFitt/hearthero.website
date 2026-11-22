@@ -5,7 +5,7 @@ import { Download } from "lucide-react";
 export function meta() {
   return [
     { title: "Terms and Conditions • HeartHero" },
-    { name: "description", content: "Terms and Conditions for HeartHero Fitness" },
+    { name: "description", content: "Terms and Conditions for HeartFitt LLC" },
   ];
 }
 
@@ -19,7 +19,7 @@ const sections: Section[] = [
   {
     title: "SMS Program",
     paragraphs: [
-      `By opting in, you agree to receive customer care-related or one-on-one communication messages from HeartHero Fitness.`,
+      `By opting in, you agree to receive customer care-related or one-on-one communication messages from HeartFitt LLC.`,
       `Message frequency may vary. Standard Message and Data Rates may apply.`,
       `Reply STOP to opt out at any time. Reply HELP for help.`,
       `Carriers are not liable for delayed or undelivered messages.`,

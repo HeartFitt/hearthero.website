@@ -187,7 +187,7 @@ const ContactForm = () => {
       <Checkbox
       label={
         <>
-        By clicking here you consent to receive sms customer care-related or one-on-one communication messages from HeartHero Fitness.
+        By clicking here you consent to receive sms customer care-related or one-on-one communication messages from HeartFitt LLC.
         Message frequency may vary. Standard Message and Data Rates may apply. Reply STOP to opt out. Reply Help
         for help.{" "}
         <Link to="/privacy-policy" target="_blank" className="underline">
