@@ -49,7 +49,7 @@ export function Hero() {
         title="Gamified,"
         accent="Heart-Healthy Exercise."
         body="Turn every workout into a game. Burn fat, train smarter, and climb the leaderboard."
-        videoSrc="https://videos.pexels.com/video-files/19282244/19282244-hd_1920_1080_25fps.mp4"
+        videoSrc="/hh_b_roll.mp4"
         
         actions={
           <>
